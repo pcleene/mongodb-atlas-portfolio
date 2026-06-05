@@ -6,6 +6,33 @@ Hands-on solution architecture and full-stack prototypes demonstrating **MongoDB
 
 ---
 
+## Start here
+
+If you only open three, open these:
+
+1. **[Real-Time Fraud Detection](https://github.com/pcleene/realtime-fraud-detection-atlas)** — sub-50ms scoring; the clearest "Atlas replaces Redis + Oracle" story.
+2. **[Retail Customer 360](https://github.com/pcleene/retail-customer-360-demo)** — one cluster running Search + Vector + Streams + agent memory end-to-end.
+3. **[Semantic Vector Router](https://github.com/pcleene/semantic-vector-router)** — a full async Python SDK; the deepest single codebase here.
+
+Or navigate by interest:
+
+```mermaid
+flowchart LR
+    Q{"What do you<br/>want to see?"}
+    Q --> RT["⚡ Real-time<br/>& streaming"]
+    Q --> SV["🔎 Search · vector<br/>· applied AI"]
+    Q --> FS["🧱 Full-stack<br/>platforms"]
+
+    RT --> fraud["Fraud Detection<br/>&lt;50ms · ~26K TPS"]
+    RT --> cdc["CRM CDC<br/>1.47M docs sharded"]
+    SV --> svr["Semantic Vector Router<br/>Python SDK"]
+    SV --> rag["Banking RAG<br/>Atlas vs Aurora"]
+    FS --> c360["Retail Customer 360"]
+    FS --> util["Utility Mobile<br/>shard · geo · time series"]
+```
+
+---
+
 ## Featured projects
 
 | Project | What it demonstrates | Stack |
@@ -50,6 +77,7 @@ Hands-on solution architecture and full-stack prototypes demonstrating **MongoDB
 - **Anonymization:** Public repos use fictional industry labels (e.g. “Regional Bank”, “National Utility”). No client branding ships in code or docs.
 - **Secrets:** `.env` files are never committed; use `.env.example` in each repo.
 - **Experimental:** [Semantic Vector Router](https://github.com/pcleene/semantic-vector-router) is a research prototype — APIs and design may change.
+- **License:** These demos are shared for evaluation and learning. Each repo carries its own license; absent one, treat the code as "look, don't ship" — not licensed for production reuse.
 
 ---
 
